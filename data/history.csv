@@ -1,4 +1,5 @@
 date,"raw",amount,type,id,rdate,vdate,"label"
+2026-12-15,"Sysnove Paiement facture Sysnove 9629",-390.3,direct_debit,qonto24emepro,2026-12-15,2026-12-15,"Sysnove Paiement facture Sysnove 9629"
 2026-12-15,"SYNDIC   GESTION DES VINS DE CHATEAUMEILLANT Hebergement 4eme trim 26",90.53,income,qonto24emepro,2026-12-15,2026-12-15,"SYNDIC   GESTION DES VINS DE CHATEAUMEILLANT Hebergement 4eme trim 26"
 2026-12-14,"UNION INTERP.VIN CAHORS Solde plateforme",4036.5,income,qonto24emepro,2026-12-14,2026-12-14,"UNION INTERP.VIN CAHORS Solde plateforme"
 2026-12-14,"24eme // Jean-Baptiste LE METAYER NDF 12/2026",-90.4,transfer,qonto24emepro,2026-12-14,2026-12-14,"24eme // Jean-Baptiste LE METAYER NDF 12/2026"
