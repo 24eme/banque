@@ -1,4 +1,5 @@
 date,"raw",amount,type,id,rdate,vdate,"label"
+2026-12-31,"S.A.S. SILLAGE EXPERTS P prelevement echeance decembre 2",-662.4,direct_debit,qonto24emepro,2026-12-31,2026-12-31,"S.A.S. SILLAGE EXPERTS P prelevement echeance decembre 2"
 2026-12-30,"Conseil Interprofessionnel des Vins de Provence 2026113001770",6825,income,qonto24emepro,2026-12-30,2026-12-30,"Conseil Interprofessionnel des Vins de Provence 2026113001770"
 2026-12-30,"CIVA 24EME 2026113001769",3900,income,qonto24emepro,2026-12-30,2026-12-30,"CIVA 24EME 2026113001769"
 2026-12-29,"SNCF-VOYAGEURS",-299,card,qonto24emepro,2026-12-29,2026-12-29,"SNCF-VOYAGEURS"
